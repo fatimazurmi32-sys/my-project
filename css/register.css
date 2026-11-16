@@ -1,0 +1,107 @@
+/* ===== GOOGLE FONT ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ===== TYPOGRAPHY ===== */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgb(51, 65, 85);
+    background-color: white;
+}
+
+body {
+    background-color: rgb(207, 215, 221);
+    color: #c6a47e;
+}
+form {
+    color: rgb(247, 247, 247))
+}
+button {
+    background-color: azure;
+    color: azure;
+}
+button:hover {
+    background-color: bisque;
+}
+/* ===== SELECTORS ===== */
+
+/* Element selector */
+p {
+    color: var(--text-color);
+}
+
+/*==Class selector 1==*/
+.form {
+    max-width: 500px;
+    padding: 20px;
+}
+
+/*====Class selector 2==== */
+.highlight {
+    color: #1E293B;
+}
+
+/* ID selector */
+#about {
+    padding: 15px;
+}
+
+/* Group selector */
+h1, h2, h3 {
+    color: #1E293B;
+}
+
+/* Descendant selector */
+.form label {
+    color: #c6a47e;
+}
+/*===== LINKS AND STATES =====*/
+
+nav a {
+    text-decoration: none;
+    color: #1E293B;
+}
+
+nav a:hover {
+    color: #c6a47e;
+}
+
+nav a:focus-visible {
+    outline: 2px solid #c6a47e
+}
+/* ===== TEXT STYLING ===== */
+
+.form h2 {
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.tagline {
+    font-style: italic;
+}
+
+p::first-letter {
+    color: #c6a47e;
+    font-size: 1.5rem;
+}
+/*TABLE*/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #1E293B;
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F1F5F9;
+}
