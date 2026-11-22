@@ -4,34 +4,43 @@
     <link rel="stylesheet" href="css/register.css" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>STUDENT REGISTRATION</title>
 </head>
 <body>
     
-     <h2 class="form">Student Registration Form</h2>
+     <h2>Student Registration Form</h2>
 
-    <form>
+    <form class="form">
 
-        <label>Full Name:</label><br>
-        <input type="text" placeholder="Enter your full name"><br><br>
-
-        <label>Email Address:</label><br>
-        <input type="email" placeholder="Enter your email"><br><br>
-
-        <label>Password:</label><br>
-        <input type="password" placeholder="Enter password"><br><br>
-
-        <label>Gender:</label><br>
-
-        <input type="radio" name="gender"> Male
-        <input type="radio" name="gender"> Female
-
-        <br><br>
-
-        <label>Date of Birth:</label><br>
-        <input type="date"><br><br>
-
-        <label>Department:</label><br>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name">
+        
+        <label>Email Address:</label>
+        <input type="email" placeholder="Enter your email">
+        
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password">
+        
+        <div class="form-group">
+            <label>Gender:</label>
+            <div class="gender-option">
+                <label>
+                    <input type="radio" name="Gender">
+                    male
+                </label>
+                
+                <label>
+                    <input type="radio" name="Gender">
+                    female
+                </label>
+            </div>
+        </div>
+        
+        
+        <label>Date of Birth:</label>
+        <input type="date">
+        
+        <label>Department:</label>
 
         <select>
             <option>Select Department</option>
@@ -40,17 +49,21 @@
             <option>Cyber Security</option>
         </select>
 
-        <br><br>
+        
 
-        <label>About Yourself:</label><br>
+        <label>About Yourself:</label>
         <textarea rows="5" cols="30"
         placeholder="Tell us about yourself"></textarea>
 
-        <br><br>
+        
 
-        <input type="checkbox"> I agree to the terms and conditions.
-
-        <br><br>
+        <div class="terms-group">
+            <input type="checkbox" id="terms">
+            <label for="terms">
+                I agree to the terms and agreements
+            </label>
+        </div>
+        
 
         <button type="submit">Register</button>
         <button type="reset">Clear Form</button>
