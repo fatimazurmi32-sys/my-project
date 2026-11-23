@@ -1,24 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="css/register.css"/>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STUDENT REGISTRATION</title>
+    <title>Fatima | Personal Website</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/register.css"/>
 </head>
+
 <body>
-    <header>
-        <nav class="container">
-            <div class="brand">
-            <img src="images/WhatsApp Image 2026-11-11 at 03.06.02.jpeg" alt="My logo" class="logo">
-            <h2 class="logo">FATIMA</h2>
-            </div>
-            <ul>
-                <li><a href="index.html">home</a></li>
-                <li><a href="about.html">about</a></li>
-                <li><a href="register.html">register</a></li>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="container navbar">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="Fatima logo" class="logo">
+                
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="register.html">Register</a></li>
             </ul>
         </nav>
     </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container">
+            <img src="images/WhatsApp Image 2026-11-11 at 03.06.02.jpeg" alt="Portrait of Fatima" class="profile-photo">
+
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY WEBSITE</p>
+                <h1>Hello, I'm <span>Fatima</span></h1>
+                <p>
+                    I am a Software Engineering student passionate about
+                    technology, creativity and building useful digital solutions.
+                </p>
+                <a href="#about" class="btn">Explore My Website</a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="section container">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="about-card">
+                <p>
+                    I am a Software Engineering student with an interest in
+                    web development and problem-solving. I enjoy learning new
+                    technologies and using my skills to create simple,
+                    functional and attractive websites.
+                </p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="section container">
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-list">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Web Design</span>
+                <span class="skill">Problem Solving</span>
+                <span class="skill">Teamwork</span>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section container">
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="projects-grid">
+
+                <article class="project-card">
+                    <h3>Registration Form</h3>
+                    <p>
+                        A registration page created with HTML and CSS,
+                        featuring different form input fields.
+                    </p>
+                    <a href="register.html">View Project</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Personal Website</h3>
+                    <p>
+                        A personal website designed to introduce my
+                        background, interests and technical skills.
+                    </p>
+                    <a href="index.html">View Project</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Web Design Practice</h3>
+                    <p>
+                        A collection of practice layouts developed
+                        while learning HTML and CSS.
+                    </p>
+                    <a href="#skills">View Skills</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PROJECT TABLE -->
+        <section class="section container">
+            <h2 class="section-title">Project Overview</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project</th>
+                            <th>Technology</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Registration Form</td>
+                            <td>HTML, CSS</td>
+                            <td>Completed</td>
+                        </tr>
+
+                        <tr>
+                            <td>Personal Website</td>
+                            <td>HTML, CSS</td>
+                            <td>In Progress</td>
+                        </tr>
+
+                        <tr>
+                            <td>Web Design Practice</td>
+                            <td>HTML, CSS</td>
+                            <td>In Progress</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Fatima. All rights reserved.</p>
+        <p>Designed with HTML and CSS.</p>
+        <a href="register.html">Register Here</a>
+    </footer>
+
 </body>
 </html>
