@@ -1,80 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="css/register.css" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>STUDENT REGISTRATION</title>
+    <title>Student Registration | Fatima Zurmi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/register.css">
 </head>
+
 <body>
-    
-     <h2>Student Registration Form</h2>
 
-    <form class="form">
+<header class="site-header">
+    <nav class="container navbar">
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Fatima logo" class="logo">
+            <span>FATIMA ZURMI</span>
+        </a>
 
-        <label>Full Name:</label>
-        <input type="text" placeholder="Enter your full name">
-        
-        <label>Email Address:</label>
-        <input type="email" placeholder="Enter your email">
-        
-        <label>Password:</label>
-        <input type="password" placeholder="Enter password">
-        
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="register.html" class="nav-button active">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="registration-page">
+
+    <div class="registration-intro">
+        <p class="eyebrow">JOIN OUR COMMUNITY</p>
+        <h1>Student <span>Registration.</span></h1>
+        <p>Please complete the form below with your information.</p>
+    </div>
+
+    <form class="form" action="#" method="get">
+
+        <div class="form-heading">
+            <h2>Personal Information</h2>
+            <p>All required fields are marked with *</p>
+        </div>
+
         <div class="form-group">
-            <label>Gender:</label>
-            <div class="gender-option">
+            <label for="fullname">Full Name *</label>
+            <input type="text" id="fullname" name="fullname"
+                placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password *</label>
+            <input type="password" id="password" name="password"
+                placeholder="Create a password" required minlength="8">
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+
+            <div class="gender-options">
                 <label>
-                    <input type="radio" name="Gender">
-                    male
+                    <input type="radio" name="gender" value="Male">
+                    Male
                 </label>
-                
+
                 <label>
-                    <input type="radio" name="Gender">
-                    female
+                    <input type="radio" name="gender" value="Female">
+                    Female
                 </label>
             </div>
         </div>
-        
-        
-        <label>Date of Birth:</label>
-        <input type="date">
-        
-        <label>Department:</label>
 
-        <select>
-            <option>Select Department</option>
-            <option>Software Engineering</option>
-            <option>Computer Science</option>
-            <option>Cyber Security</option>
-        </select>
+        <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+        </div>
 
-        
+        <div class="form-group">
+            <label for="department">Department *</label>
 
-        <label>About Yourself:</label>
-        <textarea rows="5" cols="30"
-        placeholder="Tell us about yourself"></textarea>
+            <select id="department" name="department" required>
+                <option value="">Select Department</option>
+                <option value="Software Engineering">Software Engineering</option>
+                <option value="Computer Science">Computer Science</option>
+                <option value="Cyber Security">Cyber Security</option>
+            </select>
+        </div>
 
-        
+        <div class="form-group">
+            <label for="about-yourself">About Yourself</label>
+            <textarea id="about-yourself" name="about"
+                rows="5" placeholder="Tell us about yourself"></textarea>
+        </div>
 
         <div class="terms-group">
-            <input type="checkbox" id="terms">
+            <input type="checkbox" id="terms" required>
             <label for="terms">
-                I agree to the terms and agreements
+                I agree to the terms and conditions.
             </label>
         </div>
-        
 
-        <button type="submit">Register</button>
-        <button type="reset">Clear Form</button>
+        <div class="form-actions">
+            <button type="submit" class="btn">Submit Registration</button>
+            <button type="reset" class="reset-btn">Clear Form</button>
+        </div>
 
     </form>
 
-    <hr>
+</main>
 
-    <footer>
-        <p class="highlight"> &copy; 2026 Fatima Zurmi. All Rights Reserved.</p>
-    </footer>
-    
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 Fatima Zurmi. All rights reserved.</p>
+        <a href="index.html">Return Home ↑</a>
+    </div>
+</footer>
+
 </body>
 </html>
