@@ -38,6 +38,7 @@
 
         <div class="hero-content">
             <p class="eyebrow">SOFTWARE ENGINEERING STUDENT</p>
+            <p id="greeting"></p>
 
             <h1>
                 Hello, I'm <span>Fatima.</span>
@@ -108,12 +109,20 @@
                     how technology works and turning ideas into
                     functional and visually appealing experiences.
                 </p>
+                <p id="extra-about" class="hidden">
+                  I am passionate about technology, continuous learning
+                  and creating digital solutions that solve real problems.
+                  I hope to build a successful career in software engineering
+                  and contribute to meaningful projects.
+               </p>
 
-                <p>
-                    I believe in continuous learning, creativity
-                    and building skills that can make a difference.
-                </p>
+               <button type="button" id="more-button" class="btn">
+                  Show more about me
+                </button>
 
+                <p id="learning-years"></p>
+
+                
                 <a href="about.html" class="text-link">
                     Discover my story ↗
                 </a>
@@ -133,30 +142,15 @@
 
             <div class="skills-grid">
 
-                <div class="skill-card">
-                    <span class="skill-number">01</span>
-                    <h3>HTML</h3>
-                    <p>Building structured and meaningful web pages.</p>
-                </div>
+               <input
+                  type="text"
+                  id="skill-search"
+                  placeholder="Search for a skill..."
+               >
 
-                <div class="skill-card">
-                    <span class="skill-number">02</span>
-                    <h3>CSS</h3>
-                    <p>Creating attractive layouts and responsive designs.</p>
-                </div>
+              <ul class="skills-list" id="skills-list"></ul>
 
-                <div class="skill-card">
-                    <span class="skill-number">03</span>
-                    <h3>Web Design</h3>
-                    <p>Exploring visual presentation and user experience.</p>
-                </div>
-
-                <div class="skill-card">
-                    <span class="skill-number">04</span>
-                    <h3>Problem Solving</h3>
-                    <p>Approaching challenges with curiosity and logic.</p>
-                </div>
-
+              <p id="skills-count"></p>
             </div>
         </div>
 
@@ -172,44 +166,9 @@
 
         <div class="projects-grid">
 
-            <article class="project-card">
-                <div class="project-top">
-                    <span>01 / WEB DEVELOPMENT</span>
-                    <span>↗</span>
-                </div>
-                <h3>Personal Portfolio</h3>
-                <p>
-                    A personal website introducing my background,
-                    interests, skills and journey in technology.
-                </p>
-                <a href="about.html">Explore Project ↗</a>
-            </article>
+            <div class="projects-grid" id="projects-grid"></div>
 
-            <article class="project-card">
-                <div class="project-top">
-                    <span>02 / HTML & CSS</span>
-                    <span>↗</span>
-                </div>
-                <h3>Student Registration</h3>
-                <p>
-                    A student registration interface designed
-                    with structured HTML and styled using CSS.
-                </p>
-                <a href="register.html">Explore Project ↗</a>
-            </article>
-
-            <article class="project-card">
-                <div class="project-top">
-                    <span>03 / LEARNING</span>
-                    <span>↗</span>
-                </div>
-                <h3>Web Design Practice</h3>
-                <p>
-                    An ongoing exploration of layouts,
-                    styling techniques and responsive web design.
-                </p>
-                <a href="#skills">View Skills ↗</a>
-            </article>
+            <p id="project-count"></p>
 
         </div>
 
@@ -265,6 +224,13 @@
             </a>
         </div>
     </section>
+    <button
+       type="button"
+       id="back-to-top"
+       class="btn hidden"
+    >
+       Back to top ↑
+    </button>
 
 </main>
 
@@ -274,6 +240,8 @@
         <a href="index.html">Back to top ↑</a>
     </div>
 </footer>
+
+<script src="java script/app.js"></script>
 
 </body>
 </html>
